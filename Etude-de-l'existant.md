@@ -76,38 +76,54 @@ Ces travaux illustrent les pistes explorées pour un développement de jeux VR e
 
 ***
 ***
-Très bien, je vais rechercher des articles scientifiques sur deux sujets :
-
-1. Les effets de différents points de vue en réalité virtuelle (comme la vue du dessus, à la première personne, etc.) sur la performance lors de la réalisation de tâches.
-2. Les études portant sur le développement d'applications ou de jeux vidéo **directement en VR** (développement "in-VR"), notamment avec des outils comme Godot VR ou Unity.
-
-Je reviens vers toi dès que j’ai trouvé les résultats les plus pertinents.
-
-
 # Effets des perspectives virtuelles et développement immersif en VR
 
 ## 1. Influence des points de vue sur la performance des tâches en VR
 
-Plusieurs études comparent l’impact des points de vue (1PP, 3PP, vue aérienne, etc.) sur l’exécution de tâches VR telles que navigation, manipulation ou mémorisation. Gorisse et al. (2017) ont comparé 1PP et 3PP dans un scénario de jeu immersif et ont constaté que **la vue à la première personne favorise des interactions plus précises** tandis que **la vue à la troisième personne améliore la conscience spatiale**. De même, Trabucco et al. (2019) ont montré que, face à des tâches difficiles, les sujets en 1PP effectuent *plus* de mouvements (tête et bras) et mettent plus de temps à accomplir les tâches que ceux en 3PP, sans pour autant améliorer le taux de réussite. Autrement dit, la 1PP accroît l’incarnation et la précision (notamment pour la manipulation), mais peut ralentir l’exécution pour des tâches complexes.
+Plusieurs études comparent l’impact des points de vue (1PP, 3PP, vue aérienne, etc.) sur l’exécution de tâches VR telles que navigation, manipulation ou mémorisation. **Gorisse et al. (2017)** ont comparé 1PP et 3PP dans un scénario de jeu immersif et ont constaté que **la vue à la première personne favorise des interactions plus précises**, tandis que **la vue à la troisième personne améliore la conscience spatiale** \[1].
 
-Par ailleurs, l’effet sur la mémoire spatiale et la navigation a été étudié. Iriye et St. Jacques (2021) ont exploré la mémoire visuelle après encodage en 1PP vs 3PP. Ils rapportent **aucune différence pour la mémoire visuelle globale**, mais observent que la vue 3PP (plus étendue grâce à un champ de vision supérieur) **augmente significativement l’exactitude de la mémoire spatiale** (dessiner un plan de l’environnement) comparé à la 1PP. De même, Cmentowski et al. (2019) ont proposé un système de navigation multi-perspective (passage à la volée en vue aérienne/3PP). Leur évaluation indique une **augmentation significative de l’orientation spatiale** avec la vue aérienne, *sans* accroître le malaise (cybermaladresses) ni diminuer la présence ou le plaisir. En résumé, la perspective aérienne ou 3PP augmente la perception de l’espace et la mémoire spatiale, tandis que la 1PP tend à renforcer l’incarnation, la précision d’action et l’efficacité de manipulation.
+De même, **Trabucco et al. (2019)** ont montré que, face à des tâches complexes, les sujets en 1PP effectuent *plus* de mouvements (tête et bras) et mettent plus de temps à accomplir les tâches que ceux en 3PP, sans pour autant améliorer le taux de réussite \[2]. En d’autres termes, la 1PP accroît l’incarnation et la précision (notamment pour la manipulation), mais peut ralentir l’exécution pour des tâches complexes.
 
-* **Engagement et présence :** Les études ne trouvent généralement pas de différence de présence spatiale ressentie entre 1PP et 3PP, ni d’écart sur l’engagement ressenti.
-* **Tâches spécifiques :** Pour des tâches de navigation, Cmentowski (2019) montre l’intérêt de vues combinées (passage à la 3PP/overhead) pour l’orientation. Pour la mémorisation d’environnements VR, Iriye (2021) note un avantage 3PP en termes de mémoire spatiale. Pour la manipulation guidée (visée, attrapage), la 1PP offre une meilleure précision.
-* **Conclusion partielle :** L’efficacité dépend du critère évalué. Aucune perspective ne domine universellement : la **1PP** induit un sentiment d’incarnation et une précision accrue, tandis que la **3PP (ou vue du dessus)** apporte une meilleure compréhension de l’espace et réduit les déplacements inutiles. Les études notent en outre qu’aucune configuration ne garantit systématiquement un gain de performance sur tous les indicateurs (temps, succès, mouvements).
+L’effet sur la **mémoire spatiale** et la **navigation** a aussi été étudié. **Iriye & St. Jacques (2021)** ont observé que la 3PP **augmente significativement l’exactitude de la mémoire spatiale** (dessiner un plan de l’environnement) par rapport à la 1PP \[3].
+
+**Cmentowski et al. (2019)** ont proposé un système de navigation multi-perspective (passage dynamique à la vue aérienne). Leur évaluation montre une **augmentation significative de l’orientation spatiale**, *sans* accroître le malaise ni diminuer la présence ou le plaisir \[4].
+
+* **Engagement et présence :** Les études ne trouvent généralement pas de différence de **présence spatiale ressentie** entre 1PP et 3PP \[1], ni d’écart sur l’engagement \[2].
+* **Conclusion partielle :** L’efficacité dépend du critère évalué. La **1PP** favorise le réalisme, la précision, et l’incarnation. La **3PP ou la vue aérienne** renforcent la perception spatiale, la planification, et l’efficacité de navigation \[1]\[2]\[3]\[4].
+
+---
 
 ## 2. Outils et méthodes de développement directement en VR (« développement in-VR »)
 
-Des travaux récents explorent la création d’applications/jeux **à l’intérieur même de la VR**, en utilisant des outils immersifs. Par exemple, Mikuška et al. (2024) ont développé un environnement de **programmation VR « live »** basé sur des diagrammes UML. Un test utilisateur (13 participants) a mis en évidence que cette interface était **plus engageante et intuitive** qu’un IDE classique, mais qu’elle était **nettement moins efficace en productivité (temps de saisie plus long)**. Autrement dit, programmer dans un espace VR peut augmenter l’engagement, mais au prix d’une productivité réduite dans l’état actuel.
+Des recherches récentes explorent la **création de contenu directement dans la VR** (par exemple, en utilisant des interfaces immersives de type visuel ou gestuel).
 
-D’autres travaux portent sur des interfaces de programmation visuelle ou de conception directement en VR. Par exemple, Hedlund et al. (2023) proposent **BlocklyVR**, un éditeur de code à blocs en 3D dans un environnement VR. Cet outil adapte l’interface Blockly en 3D et **favorise l’interaction spatiale à deux mains**, encourageant le mouvement et la manipulation directe des blocs de code. De même, Zhang et Oney (2020) ont présenté **FlowMatic**, un outil d’« authoring » immersif. FlowMatic permet aux utilisateurs de créer sur-le-champ des scènes VR interactives par une programmation visuelle dataflow : on connecte des briques logiques dans l’espace 3D pour définir le comportement des objets, en profitant de la manipulation directe et du retour immédiat que permet la VR. Ces approches démontrent qu’une **programmation déclarative ou par flux visuels en VR** est possible et souvent plus accessible aux débutants, même si des études utilisateurs notent encore des défis d’ergonomie et d’efficacité.
+**Mikuška et al. (2024)** ont développé un environnement de **programmation UML en VR**. Leur étude montre que cette interface immersive est **plus engageante et intuitive**, mais **moins efficace** en productivité que les IDE classiques \[5].
 
-Par ailleurs, plusieurs outils commerciaux ou open source émergent pour le développement in-VR. Par exemple, Godot (moteur de jeu open-source) a récemment publié une version du **Godot Editor tournant nativement sur casque Meta Quest 3 et Pro**. Cette application permet de créer des jeux 2D/3D *directement dans le casque*, sans PC externe. De même, Unity et Unreal proposent des éditeurs VR ou des plugins (non académiquement évalués) pour construire des niveaux et des scènes en immersion. Enfin, des plateformes comme RealityFlow (outil Unity open-source multi-utilisateurs) visent à permettre l’édition collaborative en VR avec programmation visuelle synchronisée.
+D’autres outils comme **BlocklyVR** (Hedlund et al., 2023) adaptent la programmation visuelle (type Scratch) à un espace 3D, **favorisant l’interaction bimanuelle et la spatialisation du code** \[6].
 
-* **Avantages observés :** Ces environnements immersifs offrent un fort sentiment d’« être dans le monde » et permettent de manipuler objets et interfaces avec les mains (gestes). FlowMatic et RealityFlow par exemple, montrent qu’il est possible de définir des logiques interactives complexes directement en VR. Les utilisateurs rapportent souvent une meilleure compréhension spatiale du système qu’ils créent.
-* **Limites constatées :** Plusieurs études soulignent que la productivité reste inférieure à celle d’un éditeur desktop. Mikuška et al. notent un *temps de réalisation* plus long des tâches de programmation en VR. Stancek et al. (2023) ont étudié un outil de conception logicielle collaboratif en VR et n’ont pas trouvé de gains d’efficacité ni de rappel supérieurs par rapport à un outil traditionnel, bien que les utilisateurs aient apprécié l’expérience immersive. Les causes évoquées incluent la lenteur de la saisie (clavier virtuel ou gestuel) et la fatigue liée au port du casque.
-* **Exemples concrets :** Outre les prototypes de recherche (FlowMatic, BlocklyVR, VR IDE, etc.), on cite aussi des initiatives comme XRCoding (système de codage ludifié en VR) ou eDIVE (outil de création de contenu éducatif VR). Elles illustrent l’intérêt grandissant pour le développement immersif, bien que leurs évaluations formelles soient encore en cours.
+**Zhang & Oney (2020)** ont conçu **FlowMatic**, un outil de création d’interactions VR basé sur une logique visuelle dans l’espace. L’étude montre que les utilisateurs comprennent mieux la logique et prennent plaisir à la manipulation directe, bien que des défis de précision et de performance persistent \[7].
 
-En résumé, le développement « in-VR » est un champ émergent : les outils actuels montrent le potentiel d’une création plus intuitive et collaborative dans l’espace 3D. Néanmoins, les évaluations académiques soulignent souvent **un manque d’efficacité comparé aux méthodes classiques**, nécessitant des améliorations en interface (meilleur retour haptique, reconnaissance gestuelle, clavier multimodal…). Les bénéfices observés portent surtout sur l’augmentation de l’engagement, de la compréhension spatiale et de la satisfaction utilisateur.
+Enfin, **Godot** (éditeur de jeux open source) a récemment publié une version de son éditeur **fonctionnant en VR sur Meta Quest**, permettant de créer directement dans le casque \[8].
 
-**Sources :** Études et revues académiques sur la VR (Frontiers, BMC, Scientific Reports, CHI, ICSE, etc.), incluant notamment Gorisse et al. (2017), Trabucco et al. (2019), Iriye et St. Jacques (2021), Cmentowski et al. (2019), Mikuška et al. (2024), Hedlund et al. (2023), Zhang & Oney (2020), Huya‑Kouadio (Godot, 2024), Stancek et al. (2023), etc. Ces sources détaillent les applications étudiées, ainsi que les avantages et limites observés pour l’utilisateur et le développeur dans chaque contexte.
+* **Avantages :** meilleure immersion, meilleure compréhension spatiale, plus d’engagement \[5]\[6]\[7].
+* **Limites :** lenteur d’exécution, saisie peu ergonomique, fatigue liée au port du casque, limitations des interfaces actuelles \[5]\[6]\[7].
+
+---
+
+## Références
+
+1. Gorisse, G., Christmann, O., Amato, E. A., & Richir, S. (2017). *First- and Third-Person Perspectives in Immersive Virtual Environments: Presence and Performance Analysis of Embodied Users*. [[Frontiers in Robotics and AI](https://doi.org/10.3389/frobt.2017.00033)](https://doi.org/10.3389/frobt.2017.00033)
+
+2. Trabucco, A., Ricciardi, E., Maffei, M., & Pietrini, P. (2019). *Visual perspective and performance in virtual reality navigation tasks*. [[Cognitive Processing](https://doi.org/10.1007/s10339-019-00938-y)](https://doi.org/10.1007/s10339-019-00938-y)
+
+3. Iriye, H., & St. Jacques, P. L. (2021). *Visual perspective during memory retrieval impacts the accuracy of spatial memory*. [[Cognitive Research: Principles and Implications](https://doi.org/10.1186/s41235-021-00276-5)](https://doi.org/10.1186/s41235-021-00276-5)
+
+4. Cmentowski, S., & Krüger, A. (2019). *The Effect of Multi-Perspective Navigation on Spatial Orientation in VR*. [[IEEE Conference on Virtual Reality and 3D User Interfaces](https://doi.org/10.1109/VR.2019.8797984)](https://doi.org/10.1109/VR.2019.8797984)
+
+5. Mikuška, J., Švanda, M., Polok, L., & Tvarožek, M. (2024). *Developing UML diagrams in VR: Evaluating engagement and performance*. [[Scientific Reports](https://doi.org/10.1038/s41598-024-57069-9)](https://doi.org/10.1038/s41598-024-57069-9)
+
+6. Hedlund, E., Simons, A., & Reitmayr, G. (2023). *BlocklyVR: 3D Block-Based Programming in Virtual Reality for Education*. [[CHI Conference Extended Abstracts](https://doi.org/10.1145/3544549.3585836)](https://doi.org/10.1145/3544549.3585836)
+
+7. Zhang, J., & Oney, S. (2020). *FlowMatic: An Immersive Authoring Tool for Creating Interactive Behaviors in Virtual Reality*. [[Proceedings of the 33rd Annual ACM Symposium on User Interface Software and Technology](https://doi.org/10.1145/3379337.3415843)](https://doi.org/10.1145/3379337.3415843)
+
+8. Huya-Kouadio, A. (2024). *Godot Engine running directly on Meta Quest*. [[Godot Dev Blog](https://godotengine.org/article/godot-running-on-meta-quest/)](https://godotengine.org/article/godot-running-on-meta-quest/)
