@@ -24,9 +24,9 @@ Geier *et al.* (2022) ont mis au point un prototype d’IDE « VR-native » à r
 
 Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en VR. Ils représentent classes et méthodes comme des « glyphes » 3D dans un espace VR, utilisant une métaphore de ville : le programmeur peut saisir et déplacer des glyphes (objets) pour effectuer des refactorings dans le monde virtuel<sup>8</sup>.
 
-## Incarnation et perspectives utilisateur
+## Utilisation de différents points de vue en VR
 
-Une autre dimension clé de l'expérience en VR concerne l'incarnation et la perspective utilisateur. Une étude récente (2025) explore l’impact de la vue à la première personne vs troisième personne sur la navigation et le sentiment d’incarnation. Les auteurs comparent trois niveaux de réalisme des avatars (abstrait, générique, réaliste en nuage de points). Ils concluent que la première personne reste la plus efficace pour les tâches de navigation, sauf si la vue à la troisième personne est accompagnée d’un avatar très réaliste. Cela souligne l’importance de la représentation de soi pour renforcer la présence et la performance dans les environnements immersifs<sup>9</sup>.
+Lors du développement d'applications et jeux en VR, le développeur se retrouve dans le monde virtuel en ayant toujours accès aux fenêtres de l'application de développement, ce que l'on peut observer avec Godot VR. Dans ce cas, le développeur peut donc utiliser cette fenêtre pour accéder à d'autres points de vue sur la scène dans laquelle il travaille. En 2019, Johannes M. Ernst, Lars Ebrecht et Sven Schmerwitz ont présenté une recherche cherchant à aider les pilotes à mieux voir dans des conditions de visibilité réduite en leur montrant une vue extétieure (vue de derrière et au-dessus de l’hélicoptère). Une étude en simulateur avec 8 participants a montré que cette vue en 3D améliore la perception de l’environnement et réduit les mouvements de tête nécessaires.
 
 ## Synthèse et perspectives
 
@@ -64,4 +64,4 @@ Ces travaux illustrent les pistes explorées pour un développement de jeux VR e
 
 8: Giannaccari, C., et al. (2025). VR Glyph Cities: Visual code maintenance in immersive environments. *ICSE SEIS*.
 
-9: Medeiros, D., dos Anjos, R. K., Mendes, D., Pereira, J. M., Raposo, A., & Jorge, J. (2018). Keep my head on my shoulders! Why third-person is bad for navigation in VR. VRST 2018, Article 16, 1–10. ACM.
+9: 
