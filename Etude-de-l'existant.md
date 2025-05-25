@@ -26,7 +26,13 @@ Plus récemment, Giannaccari *et al.* (2025) étudient la maintenance de code en
 
 ## Utilisation de différents points de vue en VR
 
-Lors du développement d'applications et jeux en VR, le développeur se retrouve dans le monde virtuel en ayant toujours accès aux fenêtres de l'application de développement, ce que l'on peut observer avec Godot VR. Dans ce cas, le développeur peut donc utiliser cette fenêtre pour accéder à d'autres points de vue sur la scène dans laquelle il travaille. En 2019, Johannes M. Ernst, Lars Ebrecht et Sven Schmerwitz ont présenté une recherche cherchant à aider les pilotes à mieux voir dans des conditions de visibilité réduite en leur montrant une vue extétieure (vue de derrière et au-dessus de l’hélicoptère). Une étude en simulateur avec 8 participants a montré que cette vue en 3D améliore la perception de l’environnement et réduit les mouvements de tête nécessaires.
+Lors du développement d'applications et jeux en VR, le développeur se retrouve dans le monde virtuel en ayant toujours accès aux fenêtres de l'application de développement, ce que l'on peut observer avec Godot VR. Dans ce cas, le développeur peut donc utiliser cette fenêtre pour accéder à d'autres points de vue sur la scène dans laquelle il travaille. 
+
+En 2019, Johannes M. Ernst, Lars Ebrecht et Sven Schmerwitz ont présenté une recherche cherchant à aider les pilotes à mieux voir dans des conditions de visibilité réduite en leur montrant une vue extétieure (vue de derrière et au-dessus de l’hélicoptère). Une étude en simulateur avec 8 participants a montré que cette vue en 3D améliore la perception de l’environnement et réduit les mouvements de tête nécessaires<sup>9</sup>.
+
+Une autre étude faites en 2019 s'est aussi intéressé aux différentes perspectives de lors de la navigation en 3D. Le but de cette recherche était de présenter un nouveau système de réalité virtuelle collaborative permettant d’explorer de grandes scènes 3D en combinant plusieurs points de vue immersifs. Après observation, il a été conclu que les participants préfèrent nettement ce système multi-vues et se sentent plus à l’aise et plus efficaces dans leurs tâches d’exploration collaborative<sup>10</sup>.
+
+
 
 ## Synthèse et perspectives
 
@@ -64,4 +70,6 @@ Ces travaux illustrent les pistes explorées pour un développement de jeux VR e
 
 8: Giannaccari, C., et al. (2025). VR Glyph Cities: Visual code maintenance in immersive environments. *ICSE SEIS*.
 
-9: 
+9: Johannes M. Ernst, Lars Ebrecht, Sven Schmerwitz, "Virtual reality headsets as external vision displays for helicopter operations: the potential of an exocentric viewpoint," Proc. SPIE 11019, Situation Awareness in Degraded Environments 2019, 110190J 
+
+10 : Andre Kunert, Tim Weissker, Bernd Froehlich, and Alexander Kulik, "Multi-Window 3D Interaction for Collaborative Virtual Reality", European Unions Horizon 2020 Framework Programme for Research and Innovation (2019)
