@@ -40,31 +40,45 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 ### Tâche 1 : Placement précis d'objets
 
-**Objectif** : Placer 4 cubes colorés dans des socles spécifiques, dispersés dans une scène.
+**Objectif** : Placer un certains nombres de cubes dans les emplacements appropriés
 
 **Détail** :
 
-* Chaque cube doit être inséré dans le bon socle par sa couleur ou son symbole.
+* Chaque cube doit être inséré dans le bon socle par sa couleur.
 
-* Certains socles sont cachés derrière des murs.
+* Certains socles sont cachés derrière des obstacles.
 
-* Le joueur doit se déplacer ou ajuster son point de vue.
+* Le participant doit se déplacer ou ajuster son point de vue.
+
+* La tâche se termine quand le participant à placer un certain nombre de cube dans les socles
 
 **Compétences mobilisées** : repérage spatial, mémoire, précision motrice
+
+**Mise en situation** : Un développeur construit le décor de la scène de son jeu en temps réel et doit donc placer des objets à des endroits précis pour la construire.
 
 ---
 
 ### Tâche 2 : Débogage d'une erreur visuelle
 
-**Objectif** : Trouver une erreur dans une scène construite (ex : un objet mal orienté, mal aligné, ou désynchronisé).
+**Objectif** : Trouver trois erreurs dans une scène construite (un objet mal placé, un évènement visuel mal exécuté et un évènement sonore mal joué).
 
 **Détail** :
 
-* 5 objets sont disposés de manière presque identique, sauf un.
+* Une scène déjà construite est présentée au participant. Il y a trois erreurs dans celle-ci.
 
-* Le joueur doit identifier et corriger l’objet fautif.
+* Le participant a accès à une image/plan de la scène comme elle devrait être.
 
-**Compétences mobilisées** : observation, comparaison visuelle, repérage d’erreur
+* Une succession d'évènements ce présente à lui (visuels et sonores).
+
+* Il peut interragir avec les objets de l'environnement pour les faire réagir (?).
+
+* Le participant doit identifier et corriger l’objet fautif en le pointant avec le curseur.
+
+* La correction est faites automatiquement (?).
+
+**Compétences mobilisées** : observation, comparaison visuelle et sonore, repérage d’erreur
+
+**Mise en situation** : Un développeur a une scène déjà construite par un de ses collègues, mais il y a une erreur dans celle-ci (objet mal placé/séquence du jeu qui n'est pas clair...). Le développeur doit alors identifier l'élèment fautif pour le corriger.
 
 ---
 
@@ -74,11 +88,14 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Détail** :
 
-* Le joueur doit manipuler un objet qui a une réaction en dehors du champ de vision, derrière le participant par exemple.
+* Le participant doit manipuler un objet qui a une réaction en dehors du champ de vision, derrière le participant par exemple.
 
 * Il peut utiliser des écrans pour voir ce qu'il se passe derrière lui.
 
 **Compétences mobilisées** : projection mentale, coordination œil-main, adaptation à l’interface
+
+**Mise en situation** : Un développeur fait un escape game en multijoueur. Dans le jeu, lorsqu'un joueur fait une action dans un côté de la pièce, l'autre joueur en voit la réaction dans son côté de la pièce. Le but est que les deux joueurs communiquent pour trouver la solution à l'énigme. 
+Le développeur doit tester si l'énigme fonctionne alors qu'il est seul.
 
 ---
 
@@ -90,7 +107,7 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
   * Un modèle est montré 5 secondes au début (ex : empilement de blocs).
 
-  * Le joueur doit ensuite le recréer sans revoir l’exemple.
+  * Le participant doit ensuite le recréer sans revoir l’exemple.
 
 **Compétences mobilisées** : mémoire visuo-spatiale, construction 3D
 
