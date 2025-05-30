@@ -66,7 +66,7 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 * Une scène déjà construite est présentée au participant. Il y a trois erreurs dans celle-ci.
 
-* Le participant a accès à une image/plan de la scène comme elle devrait être.
+* Le participant a accès à une image/plan de la scène comme elle devrait être. (?)
 
 * Une succession d'évènements ce présente à lui (visuels et sonores).
 
