@@ -13,3 +13,5 @@ Les application VR reposent en grande partie sur la perception qu'ont les utilis
 5. Harada, Y., & Ohyama, J. (2022). [_Quantitative evaluation of visual guidance effects for 360-degree directions._](https://link.springer.com/article/10.1007/s10055-021-00574-7) Virtual Reality, 26(2), 759-770.
 
 6. Wang, Y., Hu, Z., Li, P., Yao, S., & Liu, H. (2022). [_Multiple perspectives integration for virtual reality-aided assemblability assessment in narrow assembly spaces. The International Journal of Advanced Manufacturing Technology_](https://link.springer.com/content/pdf/10.1007/s00170-021-08292-9.pdf), 119(3), 2495-2508.
+
+7. Ueda, F., Fujimoto, Y., Sawabe, T., Kanbara, M., & Kato, H. (2024). [_The influence of perspective on VR job interview training._](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1506070/pdf) Frontiers in Virtual Reality, 5, 1506070.
