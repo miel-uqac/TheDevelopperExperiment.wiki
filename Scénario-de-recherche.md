@@ -94,8 +94,8 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Compétences mobilisées** : projection mentale, coordination œil-main, adaptation à l’interface
 
-**Mise en situation** : Un développeur fait un escape game en multijoueur. Dans le jeu, lorsqu'un joueur fait une action dans un côté de la pièce, l'autre joueur en voit la réaction dans son côté de la pièce. Le but est que les deux joueurs communiquent pour trouver la solution à l'énigme. 
-Le développeur doit tester si l'énigme fonctionne alors qu'il est seul.
+**Mise en situation** : Un développeur fait un jeu en multijoueur. Dans le jeu, lorsqu'un joueur fait une action dans un côté de la pièce, l'autre joueur en voit la réaction dans son côté de la pièce. Le but est que les deux joueurs communiquent pour trouver la solution. 
+Le développeur doit alors tester si le mécanisme fonctionne alors qu'il est seul.
 
 ---
 
