@@ -9,3 +9,5 @@ Les application VR reposent en grande partie sur la perception qu'ont les utilis
 3. Monteiro, D., Liang, H. N., Xu, W., Brucker, M., Nanjappan, V., & Yue, Y. (2018). [_Evaluating enjoyment, presence, and emulator sickness in VR games based on first‐and third‐person viewing perspectives. Computer Animation and Virtual Worlds_](https://onlinelibrary.wiley.com/doi/pdf/10.1002/cav.1830?casa_token=n48XfK_V5PkAAAAA:p3IhJc6wWCZHWT9fdamhHkLWUBnKVew9vFR69jcafrZ54kig0_F8LnqTfZVYGxF86ToyJPMhROidOYg), 29(3-4), e1830.
 
 4. Cmentowski, S., Krekhov, A., & Krüger, J. (2019, October). [_Outstanding: A multi-perspective travel approach for virtual reality games. In Proceedings of the annual symposium on computer-human interaction in play_](https://dl.acm.org/doi/pdf/10.1145/3311350.3347183?casa_token=MD1NIPPsuRYAAAAA:nWe734TAHZurAixtDFVEvklk6h02tcBLMyWdr_GMJ7YLqkC5m_ZEIcwgevuHeBTwBXOF34mECYtu) (pp. 287-299).
+
+5. Harada, Y., & Ohyama, J. (2022). [_Quantitative evaluation of visual guidance effects for 360-degree directions._](https://link.springer.com/article/10.1007/s10055-021-00574-7) Virtual Reality, 26(2), 759-770.
