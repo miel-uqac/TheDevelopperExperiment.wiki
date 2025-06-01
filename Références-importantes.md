@@ -11,3 +11,5 @@ Les application VR reposent en grande partie sur la perception qu'ont les utilis
 4. Cmentowski, S., Krekhov, A., & Krüger, J. (2019, October). [_Outstanding: A multi-perspective travel approach for virtual reality games. In Proceedings of the annual symposium on computer-human interaction in play_](https://dl.acm.org/doi/pdf/10.1145/3311350.3347183?casa_token=MD1NIPPsuRYAAAAA:nWe734TAHZurAixtDFVEvklk6h02tcBLMyWdr_GMJ7YLqkC5m_ZEIcwgevuHeBTwBXOF34mECYtu) (pp. 287-299).
 
 5. Harada, Y., & Ohyama, J. (2022). [_Quantitative evaluation of visual guidance effects for 360-degree directions._](https://link.springer.com/article/10.1007/s10055-021-00574-7) Virtual Reality, 26(2), 759-770.
+
+6. Wang, Y., Hu, Z., Li, P., Yao, S., & Liu, H. (2022). [_Multiple perspectives integration for virtual reality-aided assemblability assessment in narrow assembly spaces. The International Journal of Advanced Manufacturing Technology_](https://link.springer.com/content/pdf/10.1007/s00170-021-08292-9.pdf), 119(3), 2495-2508.
