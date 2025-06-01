@@ -15,3 +15,5 @@ Les application VR reposent en grande partie sur la perception qu'ont les utilis
 6. Wang, Y., Hu, Z., Li, P., Yao, S., & Liu, H. (2022). [_Multiple perspectives integration for virtual reality-aided assemblability assessment in narrow assembly spaces. The International Journal of Advanced Manufacturing Technology_](https://link.springer.com/content/pdf/10.1007/s00170-021-08292-9.pdf), 119(3), 2495-2508.
 
 7. Ueda, F., Fujimoto, Y., Sawabe, T., Kanbara, M., & Kato, H. (2024). [_The influence of perspective on VR job interview training._](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1506070/pdf) Frontiers in Virtual Reality, 5, 1506070.
+
+8. Bhandari, N., & O’Neill, E. (2020, March). [_Influence of perspective on dynamic tasks in virtual reality. _](https://ieeexplore.ieee.org/iel7/9070012/9089432/09089540.pdf?casa_token=2EWwGDMumuwAAAAA:TXBonzyeFY4RDRtZxjfEwljB5rz98RJgfyq-kDjHOvPyPS7WpZIrrLIbkttdR1lAgwBQ4SHJEnaz)In 2020 IEEE conference on virtual reality and 3d user interfaces (VR) (pp. 939-948). IEEE.
