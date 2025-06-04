@@ -68,23 +68,17 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 ### Tâche 2 : Débogage d'une erreur visuelle
 
-**Objectif** : Trouver trois erreurs dans une scène construite (un objet mal placé, un évènement visuel mal exécuté et un évènement sonore mal joué).
+**Objectif** : Trouver trois erreurs dans une scène construite (objets mal placés).
 
 **Détail** :
 
 * Une scène déjà construite est présentée au participant. Il y a trois erreurs dans celle-ci.
 
-* Le participant a accès à une image/plan de la scène comme elle devrait être. (?)
-
-* Une succession d'évènements ce présente à lui (visuels et sonores).
-
-* Il peut interragir avec les objets de l'environnement pour les faire réagir (?).
-
 * Le participant doit identifier et corriger l’objet fautif en le pointant avec le curseur.
 
-* La correction est faites automatiquement (?).
+* La correction est faites automatiquement.
 
-**Compétences mobilisées** : observation, comparaison visuelle et sonore, repérage d’erreur
+**Compétences mobilisées** : observation, comparaison visuelle, repérage d’erreur
 
 **Mise en situation** : Un développeur a une scène déjà construite par un de ses collègues, mais il y a une erreur dans celle-ci (objet mal placé/séquence du jeu qui n'est pas clair...). Le développeur doit alors identifier l'élèment fautif pour le corriger.
 
