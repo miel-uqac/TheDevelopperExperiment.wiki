@@ -108,7 +108,7 @@ Le développeur doit alors tester si le mécanisme fonctionne alors qu'il est se
 **Implémentation** : Le participant se trouve entre 2 tables : une devant lui, une un peu plus loin derrière lui. Sur la table devant lui se trouve trois boutons sans distinctions spéciales. A sa droite, il y a un document lui indiquant une suite de couleurs (ex : rouge, bleue, vert) avec chaque mot écrit dans sa couleur. Sur la table derrière lui, se trouve 3 cubes. Lorsqu'on appuye sur un des boutons, la couleur du cube correspondant change dans un ordre précis (ex : rouge puis jaune puis orange puis rouge etc.). 
 L'écran potentiel serait placé à droite du participant.
 
-![image](https://github.com/user-attachments/assets/e21aae66-a95b-4e8a-b9dc-3b5cc9279cad)
+![image](https://github.com/user-attachments/assets/305cdbe1-176c-4c06-b954-941f9d394123)
 
 Le but du participant est d'appuyer sur les boutons pour trouver la bonne combinaison de couleur indiqué par le document. 
 
