@@ -14,7 +14,7 @@ A l'inverse des yeux humains, les casques de réalité virtuelle ne permettent p
 
 4. Wang, Y., Hu, Z., Li, P., Yao, S., & Liu, H. (2022). [_Multiple perspectives integration for virtual reality-aided assemblability assessment in narrow assembly spaces. The International Journal of Advanced Manufacturing Technology_](https://link.springer.com/content/pdf/10.1007/s00170-021-08292-9.pdf), 119(3), 2495-2508.
 
-Depuis quelques années, la VR a su trouvé sa place dans le design industriel, mais le point de vue à la première personne ne permet pas tout le temps de répondre au besoin. L'étude s'intéresse alors à l'utilisation d'un "monde en miniature" qui accompagnerai l'utilisateur lors de la réalisation de ses tâches, lui permettant de se voir à la troisième personne alors qu'il est en train de réaliser des tâches. L'étude conclut que l'outil permet une meilleure conscience spatiale, tout en gradant des interactions de qualité. 
+Depuis quelques années, la VR a su trouvé sa place dans le design industriel, mais le point de vue à la première personne ne permet pas tout le temps de répondre au besoin. L'étude s'intéresse alors à l'utilisation d'un "monde en miniature" qui accompagnerai l'utilisateur lors de la réalisation de ses tâches, lui permettant de se voir à la troisième personne alors qu'il est en train de réaliser des tâches. L'étude conclut que l'outil permet une meilleure conscience spatiale, tout en gardant des interactions de qualité. 
 
 5. Ueda, F., Fujimoto, Y., Sawabe, T., Kanbara, M., & Kato, H. (2024). [_The influence of perspective on VR job interview training._](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2024.1506070/pdf) Frontiers in Virtual Reality, 5, 1506070.
 
