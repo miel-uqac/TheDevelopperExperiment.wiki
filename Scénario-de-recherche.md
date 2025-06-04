@@ -56,12 +56,13 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Mise en situation** : Un développeur construit le décor de la scène de son jeu en temps réel et doit donc placer des objets à des endroits précis pour la construire.
 
-**Implémentation** : Le joueur se tient au milieu de 3 tables en forme de U. Il est debout/assis (?) et sur la table en face de lui, il y a un point de spawn et un bouton pour valider (?). Sur la table à sa droite, il y a un simple mur sur la longueur de la table, et sur sa gauche, il y a un mur en forme de L. 
+**Implémentation** : Le joueur se tient au milieu de 3 tables en forme de U. Il est debout/assis (?) et sur la table en face de lui, il y a un point de spawn et un bouton pour valider (?). Sur la table à sa droite, il y a un simple mur sur la longueur de la table, et sur sa gauche, il y a un mur en forme de L. L'écran sera placé derrière la table avec le bouton (?).
 
-![image](https://github.com/user-attachments/assets/358044e5-af8f-4ecb-b8a3-4a4d842ca164)
-
+![image](https://github.com/user-attachments/assets/404f30ed-e60e-432a-ac82-e998cb7e8b20)
 
 10-15 cubes vont apparaître sur le point de spawn et une zone de placement apparaîtra quelques part dans la scène sur l'une des trois tables. Le participant devra alors placer le cube dans la zone avec le plus de précision possible et valider ensuite le placement en appuyant sur le bouton. 
+
+**Ecrans** : Vue du dessus pour pouvoir trouver l'emplacement des élèments plus rapidement, et pour s'aider à faire un placement plus précis. 
 
 ---
 
