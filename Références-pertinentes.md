@@ -31,3 +31,6 @@ Dans la plupart des applications VR, notamment celles de dessins, le point de vu
 8. Dietz, D., Berger, F., Ou, C., Chiossi, F., Graeber, G., Butz, A. M., & Hoppe, M. (2024, October). [_VReflect: Designing VR-Based Movement Training with Perspectives, Mirrors and Avatars._](https://dl.acm.org/doi/pdf/10.1145/3641825.3689691?casa_token=NUPC5rzMuUUAAAAA:cRQLpzx6XDKBt3VPl5_kqWv7wJRLA9F_zLXC3Y_g0vebDhMWBkl5u00_GHeGosALlkRXSPUuW7np) In Proceedings of the 30th ACM Symposium on Virtual Reality Software and Technology (pp. 1-3).
 
 Depuis la Covid-19, l'entraînement sportif en VR s'est de plus en plus développé. En plus de l'utilisation locale de la méthode, les applications sportives en VR permettent aussi d'avoir accès à différentes vues de ses mouvements lors des exercices. L'équipe de recherche à alors créer une application VR permettant d'avoir accès à différents mirroirs lors de l'apprentissage de mouvements de karaté. L'étude a démontré qu'aucun des différents poins de vue n'est prédominants dans la réalisation de la tâche, mais que la première personne et combinaison traditionnelle des miroirs.
+
+### Parallel
+https://dl.acm.org/doi/pdf/10.1145/3652920.3652928
