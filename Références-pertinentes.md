@@ -41,3 +41,11 @@ Dans les environnements collaboratifs virtuels, les différences de point de vue
 Teo, T., Sugimoto, M., Lee, G., & Billinghurst, M. (2023). [NinjaHeads: Gaze-Oriented Parallel View System for Asynchronous Tasks.](https://dl.acm.org/doi/pdf/10.1145/3610549.3614593?casa_token=9bRHJEese40AAAAA:PMmexQ-L2xLzyW5T7n7QifkLjpFbliLjt2Q2RYvpaMVeL_MsSJCvxjaQyxW623tvEcv6Oj-yJiW4) In SIGGRAPH Asia 2023 XR (pp. 1-2).
 
 Wang, X., Shen, L., Chen, L., Fan, M., & Lee, L. H. (2025). [TeamPortal: Exploring Virtual Reality Collaboration Through Shared and Manipulating Parallel Views.](https://arxiv.org/pdf/2501.17768) arXiv preprint arXiv:2501.17768.
+
+Sypniewski, J., Klingberg, S. B., Rybar, J., & Mitchell, R. (2018, April). [Towards dynamic perspective exchange in physical games.](https://dl.acm.org/doi/pdf/10.1145/3170427.3188674?casa_token=jU7NP-heS4cAAAAA:Wt08PZuIR-4Xb1kVXKDhrVvTc1Q8JVQWV0uXe494UMRhNqPKQS2ExlN7za_0-UiSAz4J9Ftn5A27) In Extended Abstracts of the 2018 CHI Conference on Human Factors in Computing Systems (pp. 1-6).
+
+Kasahara, S., Ando, M., Suganuma, K., & Rekimoto, J. (2016, May). [Parallel eyes: Exploring human capability and behaviors with paralleled first person view sharing.](https://dl.acm.org/doi/pdf/10.1145/2858036.2858495?casa_token=k2DAewMyuTsAAAAA:JxvsIuEGBVwvdTaNAh5WIVefb6tSKNC8lby0zsMaUig4t283siKk483PsOTBbXVAz6GzWXOrMy-T) In Proceedings of the 2016 chi conference on human factors in computing systems (pp. 1561-1572).
+
+Fan, K., Huber, J., Nanayakkara, S., & Inami, M. (2014, March). [SpiderVision: extending the human field of view for augmented awareness.](https://dl.acm.org/doi/pdf/10.1145/2582051.2582100?casa_token=MfeoVWYsEk0AAAAA:xJRatIKMnlyD0YuTFSwjwPEae5DcaDc9lihxMehw7a8zaTS_A7mVPIm_UeihIBnZplTXKmTUWbsA) In Proceedings of the 5th augmented human international conference (pp. 1-8).
+
+Teo, T., Sakurada, K., & Sugimoto, M. (2023, March). [Exploring Enhancements towards Gaze Oriented Parallel Views in Immersive Tasks.](https://ieeexplore.ieee.org/iel7/10108080/10108082/10108459.pdf?casa_token=nbHYcScDk3EAAAAA:foDLxFemCPW9bHc9X2LQYCEQBfcKL9Vl_75QtMqMo-bm58Uc599LRR0RwFbGjQLZFBgNJdDkAR7u) In 2023 IEEE Conference Virtual Reality and 3D User Interfaces (VR) (pp. 620-630). IEEE.
