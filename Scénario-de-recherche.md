@@ -56,13 +56,33 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 **Mise en situation** : Un développeur construit le décor de la scène de son jeu en temps réel et doit donc placer des objets à des endroits précis pour la construire.
 
-**Implémentation** : Le joueur se tient au milieu de 3 tables en forme de U. Il est debout/assis (?) et sur la table en face de lui, il y a un point de spawn et un bouton pour valider (?). Sur la table à sa droite, il y a un simple mur sur la longueur de la table, et sur sa gauche, il y a un mur en forme de L. L'écran sera placé derrière la table avec le bouton (?).
+**Setup** : Le participant est devant une table avec une zone de spawn. Derrière la zone de spawn, se trouve un promontoire avec 3 étages.
 
-![image](https://github.com/user-attachments/assets/404f30ed-e60e-432a-ac82-e998cb7e8b20)
+- Vue du dessus de la scène :  
 
-10-15 cubes vont apparaître sur le point de spawn et une zone de placement apparaîtra quelques part dans la scène sur l'une des trois tables. Le participant devra alors placer le cube dans la zone avec le plus de précision possible et valider ensuite le placement en appuyant sur le bouton. 
+![image](https://github.com/user-attachments/assets/f0669e4b-2bd5-4c27-b4c7-6d3a4495fbe7)
 
-**Ecrans** : Vue du dessus pour pouvoir trouver l'emplacement des élèments plus rapidement, et pour s'aider à faire un placement plus précis. 
+- Promontoire avec un exemple de zone de placement : 
+
+![image](https://github.com/user-attachments/assets/e1aee928-e805-4e79-ad92-36f01c126488)
+
+**Déroulement** : 
+
+1. Le participant arrive devant la scène avec les instructions de la tâche.
+
+2. Il valide les instructions. 
+
+> Avec écran. Le participant choisit le point de vue qu'il veut avoir sur la scène.
+
+3. Un objet en forme de L apparaît dans la zone de spawn et une zone fantôme apparaît sur le promontoire.
+
+4. La participant met alors l'objet le plus précisément possible dans la zone fantôme.
+
+5. Lorsque l'objet est assez prêt, la tâche de reset.
+
+6. Elle recommence avec 10-15 objets.
+
+**Données à mesurer** : Temps de réalisation et précision de chaque placement
 
 ---
 
@@ -124,7 +144,7 @@ Le but du participant est d'appuyer sur les boutons pour trouver la bonne combin
 
 ## Données à mesurer
 
-**Quantitatif :** Temps de réalisation et nombres d'erreurs
+**Quantitatif :** Dépendent des tâches
 
 **Qualitatif :** Questionnaire post-tâche
 
