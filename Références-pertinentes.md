@@ -49,3 +49,5 @@ Kasahara, S., Ando, M., Suganuma, K., & Rekimoto, J. (2016, May). [Parallel eyes
 Fan, K., Huber, J., Nanayakkara, S., & Inami, M. (2014, March). [SpiderVision: extending the human field of view for augmented awareness.](https://dl.acm.org/doi/pdf/10.1145/2582051.2582100?casa_token=MfeoVWYsEk0AAAAA:xJRatIKMnlyD0YuTFSwjwPEae5DcaDc9lihxMehw7a8zaTS_A7mVPIm_UeihIBnZplTXKmTUWbsA) In Proceedings of the 5th augmented human international conference (pp. 1-8).
 
 Teo, T., Sakurada, K., & Sugimoto, M. (2023, March). [Exploring Enhancements towards Gaze Oriented Parallel Views in Immersive Tasks.](https://ieeexplore.ieee.org/iel7/10108080/10108082/10108459.pdf?casa_token=nbHYcScDk3EAAAAA:foDLxFemCPW9bHc9X2LQYCEQBfcKL9Vl_75QtMqMo-bm58Uc599LRR0RwFbGjQLZFBgNJdDkAR7u) In 2023 IEEE Conference Virtual Reality and 3D User Interfaces (VR) (pp. 620-630). IEEE.
+
+Schjerlund, J., Hornbæk, K., & Bergström, J. (2022, April). [Ovrlap: Perceiving multiple locations simultaneously to improve interaction in vr.](https://dl.acm.org/doi/pdf/10.1145/3491102.3501873) In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (pp. 1-13).
