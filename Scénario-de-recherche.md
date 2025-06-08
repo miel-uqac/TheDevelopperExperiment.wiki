@@ -72,7 +72,7 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 2. Il valide les instructions. 
 
-> Avec écran. Le participant choisit le point de vue qu'il veut avoir sur la scène.
+> Avec écran : Le participant choisit le point de vue qu'il veut avoir sur la scène.
 
 3. Un objet en forme de L apparaît dans la zone de spawn et une zone fantôme apparaît sur le promontoire.
 
@@ -101,6 +101,30 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 **Compétences mobilisées** : observation, comparaison visuelle, repérage d’erreur
 
 **Mise en situation** : Un développeur a une scène déjà construite par un de ses collègues, mais il y a une erreur dans celle-ci (objet mal placé/séquence du jeu qui n'est pas clair...). Le développeur doit alors identifier l'élèment fautif pour le corriger.
+
+**Setup** : Le participant se retrouve devant un table avec des objets flottants en demi-cercle au-dessus de celle-ci sur environ 4 rangées.
+
+- Vue du dessus de la tâche (les cubes sont à titres indicatifs) : 
+
+![image](https://github.com/user-attachments/assets/0aa3893b-51de-4631-8dc8-16a12e6c7c7d)
+
+**Déroulement** : 
+
+1. Le participant reçoit les instructions de la tâche et les valide. 
+
+> Avec écran : Le participant choisit le point de vue qu'il veut avoir sur la scène.
+
+2. La participant reçoit aléatoirement une des tâches suivantes : 
+
+     a. Trouver un pavée parmi des cubes de différentes couleurs
+     b. Trouver un objet avec une couleur différente parmi des objets avec une couleur similaire (ex : une légère variation de bleu)
+     c. Trouver un objet mobile parmi des objets statique (ex : faible rotation)
+
+3. Dans chacun des cas, le participant pointe avec son curseur l'objet qu'il pense est l'intrus. Il ne passe qu'à la tâche suivante que s'il réussit à trouver l'intrus (?).
+
+4. La tâche se termine lorsque chacune des tâches précédentes est complétée.
+
+**Données à mesurer** : Temps de réalisation et nombres d'erreurs
 
 ---
 
