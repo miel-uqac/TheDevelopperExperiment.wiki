@@ -62,7 +62,7 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 ![image](https://github.com/user-attachments/assets/f0669e4b-2bd5-4c27-b4c7-6d3a4495fbe7)
 
-- Promontoire avec un exemple de zone de placement : 
+- Promontoire vu de face avec un exemple de zone de placement : 
 
 ![image](https://github.com/user-attachments/assets/e1aee928-e805-4e79-ad92-36f01c126488)
 
