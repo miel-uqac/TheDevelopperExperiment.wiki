@@ -34,7 +34,7 @@ Depuis la Covid-19, l'entraînement sportif en VR s'est de plus en plus dévelop
 
 ### Parallel Views
 
-Wang, X., Shen, L., Chen, L., Fan, M., & Lee, L. H. (2025). [TeamPortal: Exploring Virtual Reality Collaboration Through Shared and Manipulating Parallel Views.](https://dl.acm.org/doi/pdf/10.1145/3652920.3652928?casa_token=U-j-XW6QArYAAAAA:NipP3Plj64bOdU2adJsVZfjQtfV7ZJep1EpB-AzHsPJj3GRy25GG5k5u3CopqguNyXGcBrLLmLyF) arXiv preprint arXiv:2501.17768.
+Teo, T., Sakurada, K., Sugimoto, M., Lee, G., & Billinghurst, M. (2024, April). [Evaluations of Parallel Views for Sequential VR Search Tasks.](https://dl.acm.org/doi/pdf/10.1145/3652920.3652928?casa_token=-zJk3tdpPmsAAAAA:j2SzDpeBZP1ltNeuUr7-1A2HSfBvZ9cIzMhySWsTF41KwBx1xPaKlxBeuiY50ME_ZMJMz7qj5GXA) In Proceedings of the Augmented Humans International Conference 2024 (pp. 148-156).
 
 Dans les environnements collaboratifs virtuels, les différences de point de vue permettent des résolutions de problèmes bien distinctes. Mais que ce passe-t-il lorsque ces points de vue sont perçus par une seule personne ? L'étude s'intéresse donc à la résolution de tâches visuelles grâces à différentes perspectives vues en même temps. Les résultats suggèrent que deux perspectives ne sont pas trop utilisés par les participants et que 8 perspectives sont trop accablantes. 4 perspectives semblent le nombre approprié pour réaliser les tâches visuelles.
 
