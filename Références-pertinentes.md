@@ -32,5 +32,12 @@ Dans la plupart des applications VR, notamment celles de dessins, le point de vu
 
 Depuis la Covid-19, l'entraînement sportif en VR s'est de plus en plus développé. En plus de l'utilisation locale de la méthode, les applications sportives en VR permettent aussi d'avoir accès à différentes vues de ses mouvements lors des exercices. L'équipe de recherche à alors créer une application VR permettant d'avoir accès à différents mirroirs lors de l'apprentissage de mouvements de karaté. L'étude a démontré qu'aucun des différents poins de vue n'est prédominants dans la réalisation de la tâche, mais que la première personne et combinaison traditionnelle des miroirs.
 
-### Parallel
-https://dl.acm.org/doi/pdf/10.1145/3652920.3652928
+### Parallel Views
+
+Wang, X., Shen, L., Chen, L., Fan, M., & Lee, L. H. (2025). [TeamPortal: Exploring Virtual Reality Collaboration Through Shared and Manipulating Parallel Views.](https://dl.acm.org/doi/pdf/10.1145/3652920.3652928?casa_token=U-j-XW6QArYAAAAA:NipP3Plj64bOdU2adJsVZfjQtfV7ZJep1EpB-AzHsPJj3GRy25GG5k5u3CopqguNyXGcBrLLmLyF) arXiv preprint arXiv:2501.17768.
+
+Dans les environnements collaboratifs virtuels, les différences de point de vue permettent des résolutions de problèmes bien distinctes. Mais que ce passe-t-il lorsque ces points de vue sont perçus par une seule personne ? L'étude s'intéresse donc à la résolution de tâches visuelles grâces à différentes perspectives vues en même temps. Les résultats suggèrent que deux perspectives ne sont pas trop utilisés par les participants et que 8 perspectives sont trop accablantes. 4 perspectives semblent le nombre approprié pour réaliser les tâches visuelles.
+
+Teo, T., Sugimoto, M., Lee, G., & Billinghurst, M. (2023). [NinjaHeads: Gaze-Oriented Parallel View System for Asynchronous Tasks.](https://dl.acm.org/doi/pdf/10.1145/3610549.3614593?casa_token=9bRHJEese40AAAAA:PMmexQ-L2xLzyW5T7n7QifkLjpFbliLjt2Q2RYvpaMVeL_MsSJCvxjaQyxW623tvEcv6Oj-yJiW4) In SIGGRAPH Asia 2023 XR (pp. 1-2).
+
+Wang, X., Shen, L., Chen, L., Fan, M., & Lee, L. H. (2025). [TeamPortal: Exploring Virtual Reality Collaboration Through Shared and Manipulating Parallel Views.](https://arxiv.org/pdf/2501.17768) arXiv preprint arXiv:2501.17768.
