@@ -116,9 +116,9 @@ Le même participant refait les mêmes tâches (dans un ordre différent avec di
 
 2. La participant reçoit aléatoirement une des tâches suivantes : 
 
-     a. Trouver un pavée parmi des cubes de différentes couleurs
-     b. Trouver un objet avec une couleur différente parmi des objets avec une couleur similaire (ex : une légère variation de bleu)
-     c. Trouver un objet mobile parmi des objets statique (ex : faible rotation)
+- Trouver un pavée parmi des cubes de différentes couleurs
+- Trouver un objet avec une couleur différente parmi des objets avec une couleur similaire (ex : une légère variation de bleu)
+- Trouver un objet mobile parmi des objets statique (ex : faible rotation)
 
 3. Dans chacun des cas, le participant pointe avec son curseur l'objet qu'il pense est l'intrus. Il ne passe qu'à la tâche suivante que s'il réussit à trouver l'intrus (?).
 
