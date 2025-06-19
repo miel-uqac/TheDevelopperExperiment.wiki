@@ -53,3 +53,7 @@ Teo, T., Sakurada, K., & Sugimoto, M. (2023, March). [Exploring Enhancements tow
 Schjerlund, J., Hornbæk, K., & Bergström, J. (2022, April). [Ovrlap: Perceiving multiple locations simultaneously to improve interaction in vr.](https://dl.acm.org/doi/pdf/10.1145/3491102.3501873) In Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems (pp. 1-13).
 
 Saidi, H., Serrano, M., & Dubois, E. (2016, September). [Investigating the effects of splitting detailed views in Overview+ Detail interfaces.](https://dl.acm.org/doi/pdf/10.1145/2935334.2935341?casa_token=WzTVnkHzrU4AAAAA:6IZFjX3v-sH-7mS8Y-VZ2xwUPwLKyaj4ntec_fg-mXvHhpMSLwgjzt6AKLOHIgyT57b-s0kJFfuH) In Proceedings of the 18th International Conference on Human-Computer Interaction with Mobile Devices and Services (pp. 180-184).
+
+### Autres 
+
+Références qui justifie les emplacements en arc de cercle : Zhou, Q. X., Jiang, G. H., Qu, Z. S., & Zhu, Y. J. (2003). [Effects of field viewing angles on object judgement [correction of jubgerent] in virtual environment.](https://pubmed.ncbi.nlm.nih.gov/14594040/) Hang tian yi xue yu yi xue gong cheng= Space medicine & medical engineering, 16(4), 292-295.
